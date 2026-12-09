@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Login</class>
+ <widget class="QWidget" name="Login">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>380</width><height>260</height></rect></property>
+  <property name="windowTitle"><string>Чудо Обувь — Вход в систему</string></property>
+  <layout class="QVBoxLayout" name="v_lay">
+   <item><widget class="QLabel" name="logo_lbl"><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+   <item><widget class="QLineEdit" name="login_edit"><property name="placeholderText"><string>Введите логин (например: isivanov)</string></property></widget></item>
+   <item><widget class="QPushButton" name="login_btn"><property name="text"><string>Войти</string></property></widget></item>
+   <item><widget class="QPushButton" name="guest_btn"><property name="text"><string>Войти как гость</string></property></widget></item>
+  </layout>
+ </widget>
+</ui>

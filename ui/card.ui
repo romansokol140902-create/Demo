@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Card</class>
+ <widget class="QFrame" name="card_frame">
+  <property name="minimumSize"><size><width>0</width><height>110</height></size></property>
+  <layout class="QHBoxLayout" name="h_card">
+   <item><widget class="QLabel" name="img_lbl"><property name="minimumSize"><size><width>110</width><height>90</height></size></property></widget></item>
+   <item>
+    <layout class="QVBoxLayout" name="v_mid">
+     <item><widget class="QLabel" name="cat_lbl"/></item>
+     <item><widget class="QLabel" name="qty_lbl"/></item>
+     <item><widget class="QLabel" name="comp_lbl"><property name="wordWrap"><bool>true</bool></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QVBoxLayout" name="v_right">
+     <item><widget class="QLabel" name="title_lbl"><property name="alignment"><set>Qt::AlignRight</set></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+     <item><widget class="QLabel" name="price_lbl"><property name="alignment"><set>Qt::AlignRight</set></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+</ui>

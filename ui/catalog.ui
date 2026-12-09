@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Catalog</class>
+ <widget class="QWidget" name="Catalog">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>980</width><height>680</height></rect></property>
+  <property name="windowTitle"><string>Чудо Обувь — Каталог обуви</string></property>
+  <layout class="QVBoxLayout" name="v_lay">
+   <item>
+    <widget class="QFrame" name="header_frame">
+     <layout class="QHBoxLayout" name="h_head">
+      <item><widget class="QLabel" name="logo_lbl"/></item>
+      <item><widget class="QLabel" name="title_lbl"><property name="text"><string>Каталог обуви</string></property></widget></item>
+      <item><spacer name="sp1"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      <item><widget class="QLabel" name="fio_lbl"><property name="text"><string>Гость</string></property></widget></item>
+      <item><widget class="QPushButton" name="logout_btn"><property name="text"><string>Выход</string></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QFrame" name="filter_frame">
+     <layout class="QHBoxLayout" name="h_filt">
+      <item><widget class="QLineEdit" name="search_edit"><property name="placeholderText"><string>Поиск по наименованию и описанию...</string></property></widget></item>
+      <item><widget class="QComboBox" name="cat_combo"/></item>
+      <item><widget class="QComboBox" name="sort_combo"/></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QScrollArea" name="scroll_area">
+     <property name="widgetResizable"><bool>true</bool></property>
+     <widget class="QWidget" name="scroll_contents">
+      <layout class="QVBoxLayout" name="cards_layout"/>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>
